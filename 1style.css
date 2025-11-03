@@ -1,0 +1,54 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+    position: ;
+}
+
+.menu_icons li{
+    height:40px;
+    width:40px;
+    float: left;
+    border-radius:50%;
+    background-color: white;
+    color:green;
+    display: inline-block;
+    font-size:20px;
+    text-align: center !important;
+    margin-top:10px;
+    margin-left: 5px;
+}
+
+.menu_icons li i{
+    margin-top:10px;
+}
+
+.menu_icons{
+	margin-left: 55%;
+}
+.nav-link{
+    display: inline-block;
+    
+    font: bold;
+}
+.footer ul li{
+    margin-top: 10px;
+}
+.footer  ul li i{
+
+    
+}
+.footerpart{
+    height: 1px;
+    width: 100%;
+    background-color: white;
+    margin-top: -15px;
+}
+.footerpart a{
+    margin-top: 40px;
+}
